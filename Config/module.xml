@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module xmlns="http://thelia.net/schema/dic/module"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://thelia.net/schema/dic/module http://thelia.net/schema/dic/module/module-2_2.xsd">
+    <fullnamespace>RecentlyViewedModerna\RecentlyViewedModerna</fullnamespace>
+    <descriptive locale="en_US">
+        <title>Recently Viewed Moderna</title>
+        <subtitle>Track and display recently viewed products</subtitle>
+        <description>Modern recently viewed products tracking with localStorage for guests and database persistence for logged-in customers. Includes REST API for sync across devices.</description>
+    </descriptive>
+    <descriptive locale="fr_FR">
+        <title>Produits consultés récemment</title>
+        <subtitle>Suivi et affichage des produits consultés</subtitle>
+        <description>Suivi moderne des produits consultés avec localStorage pour les visiteurs et persistance en base de données pour les clients connectés. Inclut une API REST pour la synchronisation multi-appareils.</description>
+    </descriptive>
+    <languages>
+        <language>en_US</language>
+        <language>fr_FR</language>
+    </languages>
+    <version>1.0.0</version>
+    <authors>
+        <author>
+            <name>Emmanuel Nurit</name>
+            <email>emmanuel@nurit.fr</email>
+        </author>
+    </authors>
+    <type>classic</type>
+    <thelia>2.5.0</thelia>
+    <stability>prod</stability>
+</module>

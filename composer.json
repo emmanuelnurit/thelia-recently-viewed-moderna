@@ -1,0 +1,29 @@
+{
+  "name": "thelia/recently-viewed-moderna",
+  "type": "thelia-module",
+  "description": "Modern recently viewed products tracking with localStorage for guests and database persistence for logged-in customers",
+  "keywords": [
+    "thelia-module",
+    "recently-viewed",
+    "e-commerce"
+  ],
+  "license": "LGPL-3.0-or-later",
+  "authors": [
+    {
+      "name": "Emmanuel Nurit",
+      "email": "emmanuel@nurit.fr"
+    }
+  ],
+  "require": {
+    "php": ">=8.2",
+    "thelia/installer": "~1.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "RecentlyViewedModerna\\": ""
+    }
+  },
+  "extra": {
+    "installer-name": "RecentlyViewedModerna"
+  }
+}

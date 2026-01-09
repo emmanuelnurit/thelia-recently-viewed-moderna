@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<routes xmlns="http://symfony.com/schema/routing"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://symfony.com/schema/routing http://symfony.com/schema/routing/routing-1.0.xsd">
+
+    <!-- Sync recently viewed items from localStorage with database -->
+    <route id="recently_viewed.sync" path="/api/recently-viewed/sync" methods="POST">
+        <default key="_controller">RecentlyViewedModerna\Controller\RecentlyViewedController::sync</default>
+    </route>
+
+    <!-- Track a product view for authenticated customer -->
+    <route id="recently_viewed.track" path="/api/recently-viewed/track" methods="POST">
+        <default key="_controller">RecentlyViewedModerna\Controller\RecentlyViewedController::track</default>
+    </route>
+
+    <!-- Get list of recently viewed products for authenticated customer -->
+    <route id="recently_viewed.list" path="/api/recently-viewed/list" methods="GET">
+        <default key="_controller">RecentlyViewedModerna\Controller\RecentlyViewedController::list</default>
+    </route>
+
+</routes>

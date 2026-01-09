@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<config xmlns="http://thelia.net/schema/dic/config"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://thelia.net/schema/dic/config http://thelia.net/schema/dic/config/thelia-1_0.xsd">
+
+    <services>
+        <!-- Register controllers -->
+        <service id="RecentlyViewedModerna\Controller\RecentlyViewedController"
+                 class="RecentlyViewedModerna\Controller\RecentlyViewedController"
+                 public="true">
+            <argument type="service" id="thelia.securityContext"/>
+            <tag name="controller.service_arguments"/>
+        </service>
+    </services>
+
+</config>
